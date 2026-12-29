@@ -6,8 +6,11 @@ A character builder and play sheet for **Pathfinder Second Edition (Remaster)**,
 
 ## Download
 
-- **Windows:** [Heroes-Heaven-Setup.exe](https://github.com/guybirinbom-hub/heroes-heaven-app/releases/latest/download/Heroes-Heaven-Setup.exe)
-- **Android:** [Heroes-Heaven-Android.apk](https://github.com/guybirinbom-hub/heroes-heaven-app/releases/latest/download/Heroes-Heaven-Android.apk)
+<a href="https://github.com/guybirinbom-hub/heroes-heaven-app/releases/latest/download/Heroes-Heaven-Setup.exe"><img src=".github/download-windows.png" alt="Get it for Windows" width="320"></a>
+&nbsp;
+<a href="https://github.com/guybirinbom-hub/heroes-heaven-app/releases/latest/download/Heroes-Heaven-Android.apk"><img src=".github/download-android.png" alt="Get it for Android" width="320"></a>
+
+The buttons always download the newest version.
 
 [What is new, and all versions](https://github.com/guybirinbom-hub/heroes-heaven-app/releases)
 
@@ -17,7 +20,7 @@ There is no iPhone or iPad version.
 
 For Windows 10 and 11.
 
-1. Download `Heroes-Heaven-Setup.exe` with the link above. If the browser says the file is not commonly downloaded, open the menu next to it and choose **Keep**.
+1. Download `Heroes-Heaven-Setup.exe` with the button above. If the browser says the file is not commonly downloaded, open the menu next to it and choose **Keep**.
 2. Open the file. Windows may show a blue window, "Windows protected your PC". It appears because the app has no paid signature from a certificate company. Press **More info**, then **Run anyway**.
 3. Follow the installer. It needs no administrator password. The app is called **Heroes Heaven 2** in the Start menu.
 
@@ -27,7 +30,7 @@ When a new version is out, the app shows a line at the top: press **Update**, th
 
 For Android 7 or newer.
 
-1. On your phone, download `Heroes-Heaven-Android.apk` with the link above.
+1. On your phone, download `Heroes-Heaven-Android.apk` with the button above.
 2. Open the downloaded file. The first time, Android says that your browser (or files app) may not install unknown apps. Press **Settings**, turn on **Allow from this source**, and go back.
 3. Press **Install**. Google Play Protect may offer to scan the app or warn that it does not know the developer. A scan is fine. To go on after a warning, open **More details** and press **Install anyway**.
 
