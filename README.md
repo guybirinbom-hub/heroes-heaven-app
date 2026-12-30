@@ -1,6 +1,6 @@
 # Heroes Heaven 2
 
-A character builder and play sheet for **Pathfinder Second Edition (Remaster)**, for **Windows** and **Android**. Build a character from level 1 to 20, then play from its sheet.
+A character builder and play sheet for **Pathfinder Second Edition (Remaster)**, for **Windows**, **Android** and **the browser**. Build a character from level 1 to 20, then play from its sheet.
 
 > **Not everything is built yet.** The parts that are not say **"Not built yet"**: you can read and pick them, but the app does not count anything from them on your sheet. Check important numbers yourself, and export your characters now and then.
 
@@ -14,7 +14,7 @@ The buttons always download the newest version.
 
 [What is new, and all versions](https://github.com/guybirinbom-hub/heroes-heaven-app/releases)
 
-There is no iPhone or iPad version.
+**In the browser:** [heroes-heaven-app.pages.dev](https://heroes-heaven-app.pages.dev). It is the same app and is always the newest version. It needs an account. On an iPhone or iPad, use the website: there is no app for them.
 
 ## Install on Windows
 
@@ -42,7 +42,13 @@ Only install files from this page. A file with the same name from another place 
 
 ## Your characters
 
-Everything is saved on your device. This version has no accounts: nothing is sent to a server, and nothing moves between your devices by itself. The app goes online only to ask GitHub whether a newer version is out, and to open a web page when you press a link.
+Everything is saved on your device, and the app works without internet.
+
+**With an account** your characters, homebrew and settings are also kept online and are the same on every device you sign in on. Accounts are by invitation: ask the person who gave you the app to add your email. Then open the app, press **First time here**, and type the code that comes by email. An account is also needed for a campaign shared between a GM and players.
+
+**Without an account** (in the installed apps only) press **Continue without an account**. Nothing is sent to a server then, and nothing moves between your devices by itself. You can sign in later in Settings → Account.
+
+Signed in or not, the app also goes online to ask GitHub whether a newer version is out, and to open a web page when you press a link.
 
 **Keep a copy.** Settings → Backup → **Export everything** saves one file with all your characters, homebrew and settings. Removing the app can delete the characters in it, so export first.
 
@@ -63,7 +69,7 @@ Heroes Heaven 2 is a separate app. It installs beside the older Heroes Heaven an
 - **Builder, levels 1 to 20:** every choice shows its full text before you pick it.
 - **Sheet:** Armor Class, saves, skills, strikes, spells, items, conditions and your own notes, on a PC and on a phone.
 - **Homebrew:** make your own items, feats, spells and more.
-- **Initiative tracker:** in the Windows app.
+- **Initiative tracker:** on a PC, in the Windows app and on the website.
 
 ## Something is wrong?
 
