@@ -68,7 +68,6 @@ Heroes Heaven 2 is a separate app. It installs beside the older Heroes Heaven an
 
 - **Builder, levels 1 to 20:** every choice shows its full text before you pick it.
 - **Sheet:** Armor Class, saves, skills, strikes, spells, items, conditions and your own notes, on a PC and on a phone.
-- **Homebrew:** make your own items, feats, spells and more.
 - **Initiative tracker:** on a PC, in the Windows app and on the website.
 
 ## Something is wrong?
